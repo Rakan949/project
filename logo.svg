@@ -1,0 +1,26 @@
+<svg width="520" height="180" viewBox="0 0 520 180" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .primary { fill: #0EA5C6; }
+    .secondary { fill: #374151; }
+    .name1 {
+      fill: #0EA5C6;
+      font-family: Arial, sans-serif;
+      font-size: 44px;
+      font-weight: 700;
+    }
+    .name2 {
+      fill: #374151;
+      font-family: Arial, sans-serif;
+      font-size: 44px;
+      font-weight: 700;
+    }
+  </style>
+
+  <!-- Monogram -->
+  <path class="secondary" d="M70 35H108C136 35 154 51 154 76C154 96 142 110 123 116L154 145H124L98 120H92V145H70V35ZM92 54V102H106C122 102 132 93 132 78C132 63 122 54 106 54H92Z"/>
+  <path class="primary" d="M58 145L99 55H118L159 145H135L127 126H89L81 145H58ZM96 108H120L108 80L96 108Z"/>
+
+  <!-- Name -->
+  <text x="185" y="82" class="name1">Rakan</text>
+  <text x="185" y="128" class="name2">Alhudaires</text>
+</svg>
